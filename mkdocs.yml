@@ -1,0 +1,73 @@
+site_name: Sidra - Siddique
+site_description: A portfolio showcasing my data analysis projects and skills.
+  
+
+#theme: readthedocs
+#theme: mkdocs
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: gray
+      accent: cyan
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue 
+      accent: cyan
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - Skills: skills.md
+  - CV: cv.md
+  - Power BI Dashboards: projects1.md
+  - Python & Data Analysis: projects2.md
+  - Services: services.md
+  - Contact: contact.md
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - footnotes
+
+plugins:
+  - search
+  # REMOVE this line below – it's incorrect and causes errors
+  # - mkdocs-material
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Sidra-Siddique363
+    - icon: fontawesome/brands/kaggle
+      link: https://kaggle.com/sidrasiddque
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/sidra-siddique78/
+
